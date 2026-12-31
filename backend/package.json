@@ -1,0 +1,35 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --use-system-ca --watch index.js",
+    "dev:agent": "node --use-system-ca livekit/agent.js dev",
+    "dev:all": "node dev.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@langchain/langgraph": "^1.8.2",
+    "@livekit/agents": "^1.12.1",
+    "@livekit/agents-plugin-cartesia": "^1.12.1",
+    "@livekit/agents-plugin-deepgram": "^1.12.1",
+    "@livekit/agents-plugin-openai": "^1.12.1",
+    "@livekit/rtc-node": "^1.2.4",
+    "@tavily/core": "^1.1.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "file-type": "^22.4.0",
+    "livekit-server-sdk": "^2.21.0",
+    "mongoose": "^9.13.6",
+    "multer": "^2.5.0",
+    "nodemon": "^3.1.14",
+    "ollama": "^0.6.4",
+    "zod": "^4.6.7"
+  }
+}
